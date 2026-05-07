@@ -4,12 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1000&color=1A6FD4&center=true&vCenter=true&width=400&lines=Initializing+4D+Pocket...;Loading+gadgets...;Ready+to+build+something+cool!" alt="typing" />
 
-<h1>
-  ／⌒ヽ &nbsp;&nbsp; Hi, I'm Tanakorn<br/>
-  （ ● ● ）<br/>
-  （ &nbsp;▽&nbsp; ）<br/>
-</h1>
-
+<h1>Hi, I'm Tanakorn</h1>
 <h3>Data Science Student @ KMITL &nbsp;|&nbsp; AI · ML · Deep Learning</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=1A6FD4&center=true&vCenter=true&width=550&lines=Graph+Neural+Networks;LLM+Fine-tuning+%26+RAG+Systems;Physics-informed+Deep+Learning;Always+pulling+new+gadgets+from+the+pocket" alt="typing skills" />
