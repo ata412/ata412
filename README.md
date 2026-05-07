@@ -91,17 +91,6 @@
 
 ---
 
-## Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=ata412&show_icons=true&theme=tokyonight&title_color=1A6FD4&icon_color=1A6FD4&hide_border=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ata412&layout=compact&theme=tokyonight&title_color=1A6FD4&hide_border=true" />
-
-</div>
-
----
-
 ## Find me
 
 <div align="center">
