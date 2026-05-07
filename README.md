@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1000&color=1A6FD4&center=true&vCenter=true&width=400&lines=Initializing+4D+Pocket...;Loading+gadgets...;Ready+to+build+something+cool!" alt="typing" />
 
 <h1>
-  ／⌒ヽ &nbsp;&nbsp; こんにちは！ I'm Tanakorn<br/>
+  ／⌒ヽ &nbsp;&nbsp; Hi, I'm Tanakorn<br/>
   （ ● ● ）<br/>
   （ &nbsp;▽&nbsp; ）<br/>
 </h1>
@@ -18,7 +18,7 @@
 
 ---
 
-## ของวิเศษใน 4D Pocket
+## From the 4D Pocket
 
 <div align="center">
 
@@ -61,7 +61,6 @@
 ## Gadgets I've Built
 
 ### PM2.5 Air Quality Forecasting — Wind-Aware GNN
-> *"ถ้าโดเรม่อนมีพัดลมวิเศษ เราก็มี wind-aware graph"*
 
 - Proposed **WAGNN** — dynamic graph GNN with physics-based wind transport formula
 - Achieved **RMSE 19.76**, **CSI 48.55%** on 24-hour forecasting, outperforming published PM2.5-GNN
@@ -70,7 +69,6 @@
 ---
 
 ### Predictive Maintenance for Aviation Fuel Nozzle Heads
-> *"ของวิเศษชื่อ 'ไม่ให้เครื่องบินพัง'"*
 
 - **ROC-AUC 0.790** — Soft Voting Ensemble (RF + XGB + LightGBM + CatBoost + HistGB)
 - Engineered **50 domain-specific features** from raw pressure measurements
@@ -79,7 +77,6 @@
 ---
 
 ### Fossil Classification AI *(CP Axtra Intern)*
-> *"ของวิเศษสำหรับนักบรรพชีวินวิทยา"*
 
 - AI model for fossil classification with data visualization and paleontological insight discovery
 - Background removal pipeline using NanoBanana + OpenCV + PIL, deployed to production
@@ -87,7 +84,7 @@
 ---
 
 ### Audio Understanding Hackathon — SuperAI SS5 x SCBX
-> *"1st Runner Up"*
+> 1st Runner Up
 
 - NLP pipeline to verify mandatory statements in call recordings
 - Fine-tuned **BERT** for tagging; SNR-based noise filtering + zero-shot LLM labeling
@@ -114,6 +111,6 @@
 
 ---
 
-*"โดเรม่อนเอาของวิเศษออกจากกระเป๋า — ผมเอา models ออกจาก terminal"*
+*"Doraemon pulls gadgets from his pocket — I pull models from my terminal"*
 
 </div>
